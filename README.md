@@ -5,7 +5,7 @@ This project focuses on cleaning, processing, and visualizing a raw employee dat
 
 ## Tools and Technologies
 - Python
-- Google Colab / Jupyter Notebook
+- Google Colab
 - Pandas
 - Matplotlib
 
